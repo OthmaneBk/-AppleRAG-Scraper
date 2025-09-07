@@ -17,7 +17,7 @@ def create_vector_store():
     # Step 1: Crawl the website using FireCrawlLoader
     print("Begin crawling the website...")
     loader = FireCrawlLoader(
-        api_key="fc-f6e9f86fc14b4946948d8a8bf1951c94", url="https://apple.com", mode="scrape")
+        api_key="*******", url="https://apple.com", mode="scrape")
     docs = loader.lazy_load()
     print(type(docs))
     for doc in docs:
